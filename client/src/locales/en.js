@@ -6,6 +6,10 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
+    reports: 'Reports',
+    toggleNavigation: 'Toggle navigation',
+    primaryNavigation: 'Main navigation',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +110,12 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: 'Submitted Orders',
+    noSubmittedOrders: 'No restocking orders have been submitted yet',
+    submittedLoadFailed: 'Failed to load submitted orders',
+    leadTimeDays: '{count} days',
+    submittedDate: 'Submitted',
+    leadTime: 'Lead Time',
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -309,6 +319,33 @@ export default {
     english: 'English',
     japanese: 'Japanese',
     selectLanguage: 'Select Language'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Choose a budget and place a restocking order for the items with the fastest-growing demand',
+    budget: 'Restocking Budget',
+    recommendedItems: 'Recommended Items',
+    totalCost: 'Total Cost',
+    remainingBudget: 'Remaining Budget',
+    itemCount: 'Items',
+    noItems: 'No items fit this budget',
+    loadFailed: 'Failed to load recommendations',
+    placeOrder: 'Place Order',
+    submitting: 'Submitting...',
+    partial: 'Partially funded',
+    orderPlaced: 'Order {orderNumber} placed. Expected lead time: {days} days.',
+    orderFailed: 'Failed to place order',
+    table: {
+      sku: 'SKU',
+      name: 'Item',
+      trend: 'Trend',
+      shortfall: 'Shortfall',
+      quantity: 'Recommended Qty',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total'
+    }
   },
 
   // Common
