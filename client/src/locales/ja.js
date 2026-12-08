@@ -6,6 +6,10 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
+    reports: 'レポート',
+    toggleNavigation: 'ナビゲーションの切り替え',
+    primaryNavigation: 'メインナビゲーション',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -106,6 +110,12 @@ export default {
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
+    submittedOrders: '発注済みの注文',
+    noSubmittedOrders: '発注済みの補充注文はまだありません',
+    submittedLoadFailed: '発注済みの注文を読み込めませんでした',
+    leadTimeDays: '{count}日',
+    submittedDate: '発注日',
+    leadTime: 'リードタイム',
     totalOrders: '総注文数',
     totalRevenue: '総収益',
     avgOrderValue: '平均注文額',
@@ -309,6 +319,33 @@ export default {
     english: 'English',
     japanese: '日本語',
     selectLanguage: '言語を選択'
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予算を選択し、需要の伸びが大きい品目の補充注文を行います',
+    budget: '補充予算',
+    recommendedItems: '推奨品目',
+    totalCost: '合計コスト',
+    remainingBudget: '残り予算',
+    itemCount: '品目数',
+    noItems: 'この予算で購入できる品目はありません',
+    loadFailed: '推奨品目を読み込めませんでした',
+    placeOrder: '注文する',
+    submitting: '送信中...',
+    partial: '一部のみ充当',
+    orderPlaced: '注文 {orderNumber} を受け付けました。リードタイム: {days}日',
+    orderFailed: '注文を送信できませんでした',
+    table: {
+      sku: 'SKU',
+      name: '品目',
+      trend: 'トレンド',
+      shortfall: '不足数',
+      quantity: '推奨数量',
+      unitCost: '単価',
+      lineTotal: '小計'
+    }
   },
 
   // Common
